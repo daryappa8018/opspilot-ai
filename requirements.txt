@@ -1,0 +1,6 @@
+# Phase 0 – LLM call + config. Later phases append to this file.
+langchain-core==1.9.3
+langchain-google-genai==4.6.0
+langchain-groq==1.2.1
+python-dotenv==1.2.4
+httpx==0.29.0

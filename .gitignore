@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# generated later (Phase 1 vector store)
+chroma_db/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
